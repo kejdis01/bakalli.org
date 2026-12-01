@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Zbulo Studio — Lidhja</title>
+<style>
+body{margin:0;background:#fbfaf6;color:#183029;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:16px}
+p{max-width:520px;line-height:1.6}
+</style>
+</head>
+<body>
+<p id="msg">Po kthehemi te Zbulo Studio…</p>
+<script>
+// Login return page for Zbulo Studio (a desktop app). The platform sends the login code here (an HTTPS address);
+// this page only hands it straight back to Studio on this same computer. Studio's port travels in `state`
+// as "<port>.<random>". Nothing is stored or sent anywhere else.
+(function () {
+  var query = new URLSearchParams(location.search), state = query.get('state') || '';
+  var port = (state.match(/^(\d{2,5})\./) || [])[1];
+  var platform = (location.hash.match(/^#(meta|google|tiktok)$/) || [])[1] || query.get('p') || 'meta';
+  if (!port || +port < 1024 || +port > 65535) {
+    document.getElementById('msg').textContent = 'Kjo faqe përdoret vetëm nga Zbulo Studio. Hap Studion dhe provo përsëri “Lidhu”.';
+    return;
+  }
+  location.replace('http://127.0.0.1:' + port + '/social/callback/' + platform + location.search);
+})();
+</script>
+</body>
+</html>
