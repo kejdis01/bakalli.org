@@ -73,8 +73,8 @@
     .hero-note::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(199,141,61,.15)}
     .hero-media{position:relative;min-height:650px}
     .hero-media::before{content:"";position:absolute;inset:28px -100px -22px 78px;border-radius:46% 0 0 46%;background:var(--sand)}
-    .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% center;border-radius:240px 24px 24px 24px;box-shadow:0 26px 70px rgba(24,48,41,.16)}
-    .hero-caption{position:absolute;right:20px;bottom:20px;max-width:250px;padding:14px 17px;border-radius:14px;background:rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(24,48,41,.12);font-size:.82rem;color:var(--muted);backdrop-filter:blur(8px)}
+    .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:240px 24px 24px 24px;box-shadow:0 26px 70px rgba(24,48,41,.16)}
+    .hero-caption{position:absolute;left:20px;bottom:20px;max-width:250px;padding:14px 17px;border-radius:14px;background:rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(24,48,41,.12);font-size:.82rem;color:var(--muted);backdrop-filter:blur(8px)}
     
     section{padding:104px 0}
     .section-head{max-width:760px;margin-bottom:48px}
@@ -184,11 +184,11 @@
     .js .reveal.in{opacity:1;transform:none}
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.btn,.pillar{transition:none}}
     @media (max-width:1000px){
-      .nav-toggle{display:grid}.nav-inner{gap:12px}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(24,48,41,.08)}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem;color:var(--ink)}.nav-links a:last-child{border-bottom:0}.hero{min-height:auto;padding-top:40px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-copy{max-width:780px}.hero-media{min-height:560px}.hero-media::before{inset:30px -100px -22px 150px}
+      .nav-toggle{display:grid}.nav-inner{gap:12px}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(24,48,41,.08)}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem;color:var(--ink)}.nav-links a:last-child{border-bottom:0}.hero{min-height:auto;padding-top:40px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-copy{max-width:780px}.hero-media{width:100%;max-width:540px;min-height:640px}.hero-media::before{inset:30px -100px -22px 150px}
       .mission-grid,.focus-grid,.contact-grid{grid-template-columns:1fr;gap:44px}.pillar-grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.vision-copy{padding:48px}.partner-grid{grid-template-columns:1fr 1fr}.partner-card:last-child{grid-column:1/-1}.family{grid-template-columns:1fr;gap:24px}
     }
     @media (max-width:650px){
-      body{font-size:16px}.wrap{width:min(100% - 28px,var(--max))}.site-nav .brand{font-size:1.05rem}.nav-inner{height:68px}.nav-give{min-height:38px;padding:8px 15px}.hero{padding:32px 0 58px}.hero-grid{gap:30px}h1{font-size:clamp(2.8rem,14vw,4.2rem)}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-note{align-items:flex-start}.hero-media{min-height:430px}.hero-media img{border-radius:120px 18px 18px 18px;object-position:50% center}.hero-caption{display:none}
+      body{font-size:16px}.wrap{width:min(100% - 28px,var(--max))}.site-nav .brand{font-size:1.05rem}.nav-inner{height:68px}.nav-give{min-height:38px;padding:8px 15px}.hero{padding:32px 0 58px}.hero-grid{gap:30px}h1{font-size:clamp(2.8rem,14vw,4.2rem)}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-note{align-items:flex-start}.hero-media{min-height:430px}.hero-media img{border-radius:120px 18px 18px 18px;object-position:50% 25%}.hero-caption{display:none}
       section{padding:76px 0}.mission-stat,.pillar-grid,.timeline,.partner-grid{grid-template-columns:1fr}.pillar{min-height:0}.partner-card:last-child{grid-column:auto}.vision-panel{min-height:620px;border-radius:0}.vision .wrap{width:100%}.vision-copy{padding:36px 22px}.vision-panel::after{background:linear-gradient(0deg,rgba(17,43,36,.94),rgba(17,43,36,.3))}.contact-form{padding:24px}.contact-form .btn{width:100%}.footer-grid{align-items:flex-start;flex-direction:column}.footer-links{flex-direction:column;gap:8px}
     }
   </style>
@@ -219,7 +219,7 @@
           <p class="hero-note">Serving from Tirana, Albania with a global focus on church multiplication and digital strategies.</p>
         </div>
         <figure class="hero-media">
-          <img src="assets/images/bakalli-couple-albania.webp" alt="Kejdis and Rudina Bakalli overlooking an Albanian town and surrounding mountains" width="1672" height="941">
+          <img src="assets/images/kejdis-rudina-hero.webp" alt="Kejdis and Rudina Bakalli smiling together" width="759" height="914" fetchpriority="high">
           <figcaption class="hero-caption">Rooted in Albania. Reaching people locally and digitally.</figcaption>
         </figure>
       </div>
@@ -300,7 +300,7 @@
 
     <section class="contact" id="contact">
       <div class="wrap contact-grid">
-        <div class="contact-copy reveal"><p class="eyebrow">Contact</p><h2>Let’s talk about what God can multiply.</h2><p>Whether you want to learn more, invite Kejdis to speak, or explore digital mission training, we would be glad to hear from you.</p><div class="contact-details"><div class="contact-item"><small>Address</small>Rr. Themistokli Germenji nr 6<br>Tirane, Albania</div><div class="contact-item"><small>Email Kejdis</small><a href="mailto:kejdis.bakalli@cru.org">kejdis.bakalli@cru.org</a></div><div class="contact-item"><small>Email Rudina</small><a href="mailto:rudina.bakalli@ccci.org">rudina.bakalli@ccci.org</a></div></div><img class="contact-photo" src="assets/images/kejdis-rudina.webp" alt="Kejdis and Rudina Bakalli smiling together" width="759" height="949" loading="lazy"></div>
+        <div class="contact-copy reveal"><p class="eyebrow">Contact</p><h2>Let’s talk about what God can multiply.</h2><p>Whether you want to learn more, invite Kejdis to speak, or explore digital mission training, we would be glad to hear from you.</p><div class="contact-details"><div class="contact-item"><small>Address</small>Rr. Themistokli Germenji nr 6<br>Tirane, Albania</div><div class="contact-item"><small>Email Kejdis</small><a href="mailto:kejdis.bakalli@cru.org">kejdis.bakalli@cru.org</a></div><div class="contact-item"><small>Email Rudina</small><a href="mailto:rudina.bakalli@ccci.org">rudina.bakalli@ccci.org</a></div></div><img class="contact-photo" src="assets/images/bakalli-couple-tirana-portrait.webp" alt="Kejdis and Rudina Bakalli overlooking an Albanian town" width="700" height="875" loading="lazy"></div>
         <form class="contact-form reveal" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="064f0a12-7454-448f-aff3-81a51bd805d1"><input type="hidden" name="subject" value="New message from bakalli.org"><input type="hidden" name="from_name" value="bakalli.org contact form"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
