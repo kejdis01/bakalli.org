@@ -5,15 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kejdis &amp; Rudina Bakalli — Church Multiplication in a Digital World</title>
   <meta name="description" content="Kejdis and Rudina Bakalli serve with Cru and Global Church Movements, equipping churches and leaders to multiply disciples in Albania and the digital world.">
+  <link rel="canonical" href="https://bakalli.org/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#214f43">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bakalli.org/">
   <meta property="og:title" content="Helping the Church multiply in a digital world.">
   <meta property="og:description" content="Kejdis and Rudina Bakalli serve with Cru and Global Church Movements, equipping churches and leaders to multiply disciples in Albania and the digital world.">
-  <meta property="og:image" content="https://bakalli.org/assets/images/og.png">
+  <meta property="og:image" content="https://bakalli.org/assets/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Helping the Church multiply in a digital world.">
   <meta name="twitter:description" content="Kejdis and Rudina Bakalli serve with Cru and Global Church Movements, equipping churches and leaders to multiply disciples in Albania and the digital world.">
-  <meta name="twitter:image" content="https://bakalli.org/assets/images/og.png">
+  <meta name="twitter:image" content="https://bakalli.org/assets/images/og.jpg">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -50,6 +56,10 @@
     .nav-links a{font-size:.92rem;font-weight:600;text-decoration:none;color:var(--muted)}
     .nav-links a:hover{color:var(--green)}
     .nav-give{min-height:42px;padding:9px 19px}
+    .nav-toggle{display:none;width:44px;height:44px;place-items:center;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+    .nav-toggle svg{width:22px;height:22px}
+    .nav-toggle .icon-close,.nav-toggle[aria-expanded="true"] .icon-open{display:none}
+    .nav-toggle[aria-expanded="true"] .icon-close{display:block}
 
     .hero{min-height:calc(100svh - 76px);display:grid;align-items:center;padding:44px 0 64px;overflow:hidden}
     .hero-grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(420px,.97fr);gap:64px;align-items:center}
@@ -65,8 +75,7 @@
     .hero-media::before{content:"";position:absolute;inset:28px -100px -22px 78px;border-radius:46% 0 0 46%;background:var(--sand)}
     .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% center;border-radius:240px 24px 24px 24px;box-shadow:0 26px 70px rgba(24,48,41,.16)}
     .hero-caption{position:absolute;right:20px;bottom:20px;max-width:250px;padding:14px 17px;border-radius:14px;background:rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(24,48,41,.12);font-size:.82rem;color:var(--muted);backdrop-filter:blur(8px)}
-    .scroll-cue{display:flex;justify-content:center;margin-top:-30px;color:var(--muted);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
-
+    
     section{padding:104px 0}
     .section-head{max-width:760px;margin-bottom:48px}
     .section-head .eyebrow{margin-bottom:12px}
@@ -102,6 +111,12 @@
     .journey h3{font-size:1.27rem}
     .journey p{margin-top:10px;color:var(--muted);font-size:.9rem}
 
+    .family{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;margin-top:56px}
+    .family img{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(24,48,41,.12)}
+    .family figcaption{color:var(--muted)}
+    .family figcaption p{margin:0 0 .8em}
+    .family figcaption strong{display:block;margin-bottom:8px;font-family:"Newsreader",serif;font-size:1.6rem;line-height:1.15;color:var(--ink)}
+
     .vision{padding:0;background:var(--white)}
     .vision-panel{position:relative;min-height:570px;display:grid;align-items:end;overflow:hidden;border-radius:28px}
     .vision-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -119,6 +134,15 @@
     .partner-card p{color:var(--muted);font-size:.95rem}
     .partner-card .btn,.partner-card .text-link{margin-top:auto;align-self:flex-start}
     .text-link{font-weight:700;color:var(--green)}
+    .prayer-form{display:grid;gap:10px;margin-top:auto}
+    .prayer-form label{font-weight:700;font-size:.85rem}
+    .prayer-form .row{display:flex;gap:8px}
+    .prayer-form input[type=email]{flex:1;min-width:0;border:1px solid #bfc7c2;border-radius:999px;padding:11px 16px;background:#fff;color:var(--ink)}
+    .prayer-form input[type=email]:focus{border-color:var(--green);outline:3px solid rgba(33,79,67,.15)}
+    .prayer-form .btn{min-height:46px;padding:10px 18px;border:0;cursor:pointer}
+    .prayer-form .btn:disabled{opacity:.65;cursor:wait}
+    .prayer-status{margin:0;font-size:.85rem;font-weight:600;color:var(--green)}
+    .prayer-status.error{color:#a63b3b}
 
     .contact{background:var(--sand)}
     .contact-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:64px}
@@ -146,16 +170,17 @@
     footer p{margin:0;font-size:.88rem}
     .footer-links{display:flex;gap:18px;flex-wrap:wrap}
     .footer-links a{color:#fff}
+    .footer-legal{margin-top:6px;font-size:.8rem;opacity:.75}
 
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
-    .reveal.in{opacity:1;transform:none}
-    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.pillar{transition:none}}
+    .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .js .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.btn,.pillar{transition:none}}
     @media (max-width:1000px){
-      .nav-links{display:none}.hero{min-height:auto;padding-top:40px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-copy{max-width:780px}.hero-media{min-height:560px}.hero-media::before{inset:30px -100px -22px 150px}
-      .mission-grid,.focus-grid,.contact-grid{grid-template-columns:1fr;gap:44px}.pillar-grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.vision-copy{padding:48px}.partner-grid{grid-template-columns:1fr 1fr}.partner-card:last-child{grid-column:1/-1}
+      .nav-toggle{display:grid}.nav-inner{gap:12px}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(24,48,41,.08)}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem;color:var(--ink)}.nav-links a:last-child{border-bottom:0}.hero{min-height:auto;padding-top:40px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-copy{max-width:780px}.hero-media{min-height:560px}.hero-media::before{inset:30px -100px -22px 150px}
+      .mission-grid,.focus-grid,.contact-grid{grid-template-columns:1fr;gap:44px}.pillar-grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.vision-copy{padding:48px}.partner-grid{grid-template-columns:1fr 1fr}.partner-card:last-child{grid-column:1/-1}.family{grid-template-columns:1fr;gap:24px}
     }
     @media (max-width:650px){
-      body{font-size:16px}.wrap{width:min(100% - 28px,var(--max))}.site-nav .brand{font-size:1.05rem}.nav-inner{height:68px}.nav-give{min-height:38px;padding:8px 15px}.hero{padding:32px 0 58px}.hero-grid{gap:30px}h1{font-size:clamp(2.8rem,14vw,4.2rem)}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-note{align-items:flex-start}.hero-media{min-height:430px}.hero-media img{border-radius:120px 18px 18px 18px;object-position:50% center}.hero-caption{display:none}.scroll-cue{display:none}
+      body{font-size:16px}.wrap{width:min(100% - 28px,var(--max))}.site-nav .brand{font-size:1.05rem}.nav-inner{height:68px}.nav-give{min-height:38px;padding:8px 15px}.hero{padding:32px 0 58px}.hero-grid{gap:30px}h1{font-size:clamp(2.8rem,14vw,4.2rem)}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-note{align-items:flex-start}.hero-media{min-height:430px}.hero-media img{border-radius:120px 18px 18px 18px;object-position:50% center}.hero-caption{display:none}
       section{padding:76px 0}.mission-stat,.pillar-grid,.timeline,.partner-grid{grid-template-columns:1fr}.pillar{min-height:0}.partner-card:last-child{grid-column:auto}.vision-panel{min-height:620px;border-radius:0}.vision .wrap{width:100%}.vision-copy{padding:36px 22px}.vision-panel::after{background:linear-gradient(0deg,rgba(17,43,36,.94),rgba(17,43,36,.3))}.contact-form{padding:24px}.contact-form .btn{width:100%}.footer-grid{align-items:flex-start;flex-direction:column}.footer-links{flex-direction:column;gap:8px}
     }
   </style>
@@ -164,7 +189,8 @@
   <nav class="site-nav" aria-label="Primary navigation">
     <div class="wrap nav-inner">
       <a class="brand" href="#top">Kejdis &amp; Rudina</a>
-      <div class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="nav-links" id="nav-links">
         <a href="#mission">Mission</a><a href="#focus">Focus</a><a href="#story">Story</a><a href="#partner">Partner</a><a href="#contact">Contact</a>
       </div>
       <a class="btn btn-primary nav-give" href="https://give.cru.org/2720160" target="_blank" rel="noopener">Give</a>
@@ -190,20 +216,19 @@
         </figure>
       </div>
     </header>
-    <div class="scroll-cue" aria-hidden="true">The mission continues below ↓</div>
-
+    
     <section class="mission" id="mission">
       <div class="wrap mission-grid">
         <div class="mission-copy reveal">
           <p class="eyebrow">Our mission</p>
           <h2>A mission at the intersection of church planting, leadership, and digital strategy.</h2>
-          <p>For more than 25 years, Kejdis has served with Cru, helping equip leaders and multiply churches across Albania, Eastern Europe, Russia, and beyond. Today, Kejdis and Rudina continue serving from Tirana while contributing to Global Church Movements’ vision of multiplying disciples, leaders, and churches in every community—including digital communities.</p>
+          <p>For nearly 30 years, Kejdis has served with Cru, helping equip leaders and multiply churches across Albania, Eastern Europe, Russia, and beyond. Today, Kejdis and Rudina continue serving from Tirana while contributing to Global Church Movements’ vision of multiplying disciples, leaders, and churches in every community—including digital communities.</p>
         </div>
         <div class="mission-stat reveal" aria-label="Mission highlights">
           <div class="stat"><strong>1998</strong><span>Kejdis began serving with Cru</span></div>
           <div class="stat"><strong>100+</strong><span>Jesus 33 churches and counting</span></div>
-          <div class="stat"><strong>3M</strong><span>views each month through a growing evangelistic website</span></div>
-          <div class="stat"><strong>60K+</strong><span>followers across social media channels</span></div>
+          <div class="stat"><strong>4M</strong><span>views each month through <em>Zbulo të vërtetën</em></span></div>
+          <div class="stat"><strong>70K+</strong><span>followers across Zbulo të vërtetën’s social channels</span></div>
         </div>
       </div>
     </section>
@@ -212,7 +237,7 @@
       <div class="wrap">
         <div class="section-head reveal"><p class="eyebrow">How we serve</p><h2 id="pillars-title">Four expressions of one calling</h2><p>Local faithfulness and global strategy belong together. Each part of our work helps disciples, leaders, and churches multiply.</p></div>
         <div class="pillar-grid">
-          <article class="pillar reveal"><span class="pillar-number">01</span><h3>Pastoring Locally</h3><p>Serving and shepherding through a local church in Tirana, Albania.</p></article>
+          <article class="pillar reveal"><span class="pillar-number">01</span><h3>Pastoring Locally</h3><p>Kejdis serves as lead pastor of Eagles Church in Tirana, where Rudina leads the women’s ministry.</p></article>
           <article class="pillar reveal"><span class="pillar-number">02</span><h3>Multiplying Churches</h3><p>Helping leaders and movements plant healthy, multiplying churches.</p></article>
           <article class="pillar reveal"><span class="pillar-number">03</span><h3>Equipping Leaders</h3><p>Training, coaching, and encouraging Christian leaders for long-term fruitfulness.</p></article>
           <article class="pillar reveal"><span class="pillar-number">04</span><h3>Digital Mission</h3><p>Developing strategies that help churches make disciples in online spaces and digital networks.</p></article>
@@ -222,7 +247,7 @@
 
     <section class="focus" id="focus">
       <div class="wrap focus-grid">
-        <div class="reveal"><p class="eyebrow">Current focus</p><h2>The digital world is a real mission field.</h2><p>Our current work helps churches engage the digital world as a place where real people gather, real relationships form, and disciples can be made. The evangelistic website Kejdis leads now reaches 3 million views each month, alongside a growing community of more than 60,000 followers across social media. We want to see leaders equipped and churches multiplied wherever people are.</p></div>
+        <div class="reveal"><p class="eyebrow">Current focus</p><h2>The digital world is a real mission field.</h2><p>Our current work helps churches engage the digital world as a place where real people gather, real relationships form, and disciples can be made. <em>Zbulo të vërtetën</em> (“Discover the Truth”), the evangelistic ministry Kejdis leads, now reaches 4 million views each month, with a growing community of more than 70,000 followers across its social media channels. We want to see leaders equipped and churches multiplied wherever people are.</p></div>
         <div class="focus-list reveal" aria-label="Current ministry focus areas"><span>Digital disciple-making</span><span>AI and ministry</span><span>Church planting movements</span><span>Leaders for digital mission</span><span>Reaching the next generation</span></div>
       </div>
     </section>
@@ -231,13 +256,17 @@
       <div class="wrap">
         <div class="section-head reveal"><p class="eyebrow">Our story</p><h2>A journey of faithful multiplication</h2><p>Not a list of titles, but a thread of calling: learn, serve, equip, multiply, and keep going where God opens doors.</p></div>
         <div class="timeline">
-          <article class="journey reveal"><time>1998</time><h3>Serving with Cru</h3><p>Kejdis began a lifelong journey of helping people know Christ and multiply their faith.</p></article>
           <article class="journey reveal"><time>Early formation</time><h3>Science and teaching</h3><p>After studying Biology and Chemistry, Kejdis taught both subjects for two years.</p></article>
+          <article class="journey reveal"><time>1998</time><h3>Serving with Cru</h3><p>Kejdis began a lifelong journey of helping people know Christ and multiply their faith.</p></article>
           <article class="journey reveal"><time>Leadership</time><h3>Equipped to serve</h3><p>A Master’s in Organizational Leadership strengthened a calling to develop people and movements.</p></article>
           <article class="journey reveal"><time>Seven years</time><h3>Eastern Europe &amp; Russia</h3><p>Led church planting efforts for Cru Global Church Movements across the region.</p></article>
           <article class="journey reveal"><time>Albania</time><h3>Jesus 33</h3><p>Co-founding leader of a national church planting movement with 100 churches and counting.</p></article>
-          <article class="journey reveal"><time>Today</time><h3>Local roots, global reach</h3><p>Pastoring in Tirana and serving GCM globally as Global Leader for Digital Strategies.</p></article>
+          <article class="journey reveal"><time>Today</time><h3>Local roots, global reach</h3><p>Kejdis is lead pastor of Eagles Church in Tirana and serves GCM globally as Global Leader for Digital Strategies. Rudina serves as a Global Digital Strategist and leads the church’s women’s ministry.</p></article>
         </div>
+        <figure class="family reveal">
+          <img src="assets/images/bakalli-family.webp" alt="Kejdis and Rudina Bakalli with their three children on a balcony in Tirana at sunset" width="1672" height="941" loading="lazy">
+          <figcaption><strong>Why we do this</strong><p>We have seen what happens when one person truly meets Jesus and then helps someone else do the same. Today many Albanians, and people all over the world, spend hours online every day searching for meaning, hope and truth. We want them to find real answers, a real community, and a local church that will walk with them.</p><p>That is why we pastor locally, equip leaders, and build digital ministry together, as a family rooted in Tirana with hearts for the whole world.</p><p><em>— Kejdis &amp; Rudina</em></p></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -254,7 +283,7 @@
       <div class="wrap">
         <div class="section-head reveal"><p class="eyebrow">Ways to partner</p><h2>Join the mission</h2><p>Every prayer, gift, and conversation helps equip another leader and move the gospel toward another community.</p></div>
         <div class="partner-grid">
-          <article class="partner-card reveal"><span class="tag">01 · Pray</span><h3>Pray with us</h3><p>Pray for churches, leaders, and digital mission opportunities around the world.</p><a class="text-link" href="mailto:rudina.bakalli@ccci.org?subject=Please%20add%20me%20to%20your%20prayer%20updates">Join prayer updates →</a></article>
+          <article class="partner-card reveal"><span class="tag">01 · Pray</span><h3>Pray with us</h3><p>Pray for churches, leaders, and digital mission opportunities around the world.</p><form class="prayer-form" id="prayer-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="064f0a12-7454-448f-aff3-81a51bd805d1"><input type="hidden" name="subject" value="Prayer updates signup — bakalli.org"><input type="hidden" name="from_name" value="bakalli.org prayer updates"><input type="hidden" name="message" value="Please add me to your prayer updates."><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true"><label for="prayer-email">Get prayer updates by email</label><div class="row"><input id="prayer-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="btn btn-primary" type="submit">Join</button></div><p class="prayer-status" role="status" aria-live="polite"></p></form></article>
           <article class="partner-card reveal"><span class="tag">02 · Give</span><h3>Give securely</h3><p>Partner financially through Cru to help equip more leaders and multiply more churches.</p><a class="btn btn-primary" href="https://give.cru.org/2720160" target="_blank" rel="noopener">Give through Cru</a></article>
           <article class="partner-card reveal"><span class="tag">03 · Connect</span><h3>Start a conversation</h3><p>Invite Kejdis to speak, learn more about the ministry, or explore digital mission training.</p><a class="text-link" href="#contact">Contact us →</a></article>
         </div>
@@ -276,12 +305,28 @@
     </section>
   </main>
 
-  <footer><div class="wrap footer-grid"><div><p class="footer-name">Kejdis &amp; Rudina Bakalli</p><p>Serving with Cru / Global Church Movements</p></div><div class="footer-links"><a href="https://www.cru.org" target="_blank" rel="noopener">Cru</a><a href="#mission">Mission</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></div></footer>
+  <footer><div class="wrap footer-grid"><div><p class="footer-name">Kejdis &amp; Rudina Bakalli</p><p>Serving with Cru / Global Church Movements</p><p class="footer-legal">© 2026 Kejdis &amp; Rudina Bakalli · <a href="/privacy.html">Privacy</a></p></div><div class="footer-links"><a href="https://www.cru.org" target="_blank" rel="noopener">Cru</a><a href="#mission">Mission</a><a href="#partner">Partner</a><a href="#contact">Contact</a></div></div></footer>
   <script>
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const revealItems = document.querySelectorAll('.reveal');
     if (reduced || !('IntersectionObserver' in window)) revealItems.forEach(item => item.classList.add('in'));
     else { const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('in'); observer.unobserve(entry.target); } }), {threshold:.12}); revealItems.forEach(item => observer.observe(item)); }
+
+    const toggle = document.querySelector('.nav-toggle'), links = document.getElementById('nav-links');
+    const setMenu = open => { toggle.setAttribute('aria-expanded', open); toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); links.classList.toggle('open', open); };
+    toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+    links.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); toggle.focus(); } });
+    window.matchMedia('(min-width:1001px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+    const prayer = document.getElementById('prayer-form');
+    prayer.addEventListener('submit', async event => {
+      event.preventDefault(); const btn = prayer.querySelector('button'), msg = prayer.querySelector('.prayer-status');
+      msg.className = 'prayer-status'; msg.textContent = ''; btn.disabled = true;
+      try { const r = await fetch(prayer.action,{method:'POST',body:new FormData(prayer),headers:{Accept:'application/json'}}); const j = await r.json(); if(!r.ok||!j.success) throw new Error(); prayer.reset(); msg.textContent = 'Thank you! We will add you to our prayer updates.'; }
+      catch { msg.textContent = 'Something went wrong. Please try again.'; msg.className = 'prayer-status error'; }
+      finally { btn.disabled = false; }
+    });
 
     const form = document.getElementById('contact-form'), status = document.getElementById('form-status'), submit = document.getElementById('contact-submit');
     form.addEventListener('submit', async event => {
